@@ -1,4 +1,4 @@
-/** intruppt in tool */
+/** with tool */
 
 import { AIMessage } from "@langchain/core/messages";
 import { StateAnnotation } from "./State";
